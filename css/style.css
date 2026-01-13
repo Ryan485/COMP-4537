@@ -1,0 +1,49 @@
+body {
+    margin: 16px;
+    font-family: Arial, sans-serif;
+}
+
+/* UI area */
+#app {
+    max-width: 900px;
+}
+
+/* controls row */
+.controls-row {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    margin: 8px 0 6px;
+}
+
+/* message line */
+.message {
+    margin: 8px 0 12px;
+    min-height: 1.2em;
+}
+
+/* game area */
+.game-area {
+    position: relative;
+    width: 100%;
+    height: calc(100vh - 140px);
+    border: 1px solid #ddd;
+    overflow: hidden;
+}
+
+/* cards */
+.color-card {
+    width: 10em;
+    height: 5em;
+    position: fixed;
+    border: 1px solid rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.color-card:disabled {
+    cursor: not-allowed;
+    opacity: 0.9;
+}
